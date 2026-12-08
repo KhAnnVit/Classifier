@@ -1,0 +1,45 @@
+
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.idea/
+.vscode/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Private data
+data/private/
+
+# Generated results
+output/
+
+# Logs
+logs/
+*.log
+
+# Temporary files
+*.tmp
+~$*
+temp/
+
+# Operating system
+Thumbs.db
+.DS_Store
+
